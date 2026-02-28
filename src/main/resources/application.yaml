@@ -1,0 +1,13 @@
+
+spring:
+  application:
+    name: userManagement
+  datasource:
+    url: jdbc:postgresql://localhost:5432/learn_db
+    username: postgres
+    password: postgres
+  jpa:
+    hibernate:
+      ddl-auto: update
+server:
+  port: 8080
